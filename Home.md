@@ -15,6 +15,7 @@ All
    - Product proposal
 
 ### Questions for Parisa
+1. ????
 
 ### Next meeting
 *Friday 18/9 2020*
