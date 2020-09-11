@@ -15,8 +15,8 @@ All
    - Product proposal
 
 ### Questions for Parisa
-1. Skal vi holde arbejde på samme måde som forrige projekter med hensyn til rapportformatet?
-2. What should the projectproposal and report?
+1. Should we keep the project format like we've done in the past projects?
+2. What should the projectproposal and report include?
 3. Should we create a groupcontract and supervisorcontract?
 
 ### Next meeting
