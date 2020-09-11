@@ -15,7 +15,7 @@ All
    - Product proposal
 
 ### Questions for Parisa
-1. ????
+1. Skal vi holde arbejde på samme måde som forrige projekter med hensyn til rapportformatet?
 
 ### Next meeting
 *Friday 18/9 2020*
