@@ -15,7 +15,7 @@ All
    - Product proposal
 
 ### Questions for Parisa
-1. Should we have the same report format like we've had in the past projects?
+1. Should we have the same report format like we've had in the past semesterprojects?
 
 ### Next meeting
 *Friday 18/9 2020*
