@@ -19,6 +19,7 @@ All
 2. What should the projectproposal and report include?
 3. Should we create a groupcontract and supervisorcontract?
 4. Is the project proposal/foundation due to october 2. or 9.?
+5. How much should the proposal draft include? 
 
 ### Next meeting
 *Friday 18/9 2020*
