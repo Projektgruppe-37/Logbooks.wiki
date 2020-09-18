@@ -6,16 +6,25 @@ Niels and Jakup attending through discord, rest physical.
 
 ### Agenda 
  - Going through Zenhub
- - 
+ - Mail to Thomas about introduction meeting friday the 25/9 at 13.00 to 15.00
+ - Talking about requirements and project description
+ - Supervisor meeting
 
 ### Questions for Parisa (parni@mmmi.sdu.dk)
 
 ### Next meeting
+ - Friday 25/9 - 10.00  
 
 ### Homework for next time:  
+ - Group and supervisor contract (Mathias)
+ - Proposal draft for approval (NOT the final draft, just the outline, and as much as possible)
+ - Timeline of whole semester including responsibilities (making it friday)
 
+### Questions for Thomas
+1. (Here)
+2. (Here)
 
-
+_________________________________________________________________________________________________________
 
 # Friday 11/9 2020
 
