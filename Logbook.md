@@ -1,3 +1,22 @@
+# Friday 18/9 -2020
+
+### Attended members:
+ALL
+Niels and Jakup attending through discord, rest physical. 
+
+### Agenda 
+ - Going through Zenhub
+ - 
+
+### Questions for Parisa (parni@mmmi.sdu.dk)
+
+### Next meeting
+
+### Homework for next time:  
+
+
+
+
 # Friday 11/9 2020
 
 ### Attended members: 
@@ -20,6 +39,7 @@ All
 3. Should we create a groupcontract and supervisorcontract?
 4. Is the project proposal/foundation due to october 2. or 9.?
 5. How much should the proposal draft include? 
+6. Will the proposal count in the final grade
 
 ### Next meeting
 *Friday 18/9 2020*
