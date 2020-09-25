@@ -1,3 +1,28 @@
+# Friday 25/9 -2020
+
+### Attended members:
+All
+Niels and Rastan attending on discord.
+
+### Agenda 
+ - Specifying each section of the project proposal - what should each contain.
+ - Started on writing the project proposal
+
+### Questions for Parisa (parni@mmmi.sdu.dk)
+
+### Next meeting
+ - Friday 02/10 - 10.00  
+
+### Homework for next time:  
+ - Finish the sections of the project proposal assigned to each group member.
+
+### Questions for Thomas
+1. (Here)
+2. (Here)
+
+_________________________________________________________________________________________________________
+
+
 # Friday 18/9 -2020
 
 ### Attended members:
