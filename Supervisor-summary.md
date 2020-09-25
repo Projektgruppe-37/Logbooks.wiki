@@ -1,8 +1,47 @@
+# Friday 25/9 - 2020
+
+### Attending members:
+ALL
+Niels and Rastan on Zoom
+
+### Next meeting:
+Friday 02/9 12.00-13.00
+
+### Agenda
+
+ - If we want physical meeting in her office next time
+   - 2 attendants (rest on Zoom)
+   - Write before thursday
+   - Find a big enough room, and then we can have a physical meeting for all members.
+
+### Questions & Answers:
+1. Interface
+ - Develop an customize user interface for the beer machine 
+
+2. Database: 
+ - Do we get a report example?
+
+3. Requirements:  
+ - What you need to work with for the beer machine to function as intended.
+
+4. Project proposal for approval:
+ - Is the structure/headlines satisfying?
+   - We need to add more
+   - The headers are fine, need more content
+
+5. Is the stakeholder Refslevbæk Bryghus A/S?
+ - Yes, they are a stakeholder
+
+6. Timetable
+ - Do not focus on that now, finish the project proposal first. 
+ - Can be included in the project proposal (could be in "Organization") 
+
+
 # Friday 18/9 - 2020
 
 ### Attending members:
 ALL
-Niels and Jakup on discord, rest physical
+Niels and Jakup on Zoom
 
 ### Next meeting:
 Friday 25/9 12.00-13.00
