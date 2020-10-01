@@ -1,3 +1,28 @@
+# Friday 1/10 -2020
+# _EXTRA MEETING_
+
+### Attended members:
+All  
+Niels and Mathias attending on discord.
+
+### Agenda 
+ - Writing project proposal
+ - Talking about requirements and creating an Use Case diagram 
+
+### Questions for Parisa (parni@mmmi.sdu.dk)
+
+### Next meeting
+ - Friday 02/10 - 10.00  
+
+### Homework for next time:  
+ - Finish the sections of the project proposal assigned to each group member.
+
+### Questions for Thomas
+1. (Here)
+2. (Here)
+
+_________________________________________________________________________________________________________
+
 # Friday 25/9 -2020
 
 ### Attended members:
