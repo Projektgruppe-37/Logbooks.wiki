@@ -1,4 +1,4 @@
-# Friday 1/10 -2020
+# Friday 1/10 - 2020
 # _EXTRA MEETING_
 
 ### Attended members:
@@ -23,7 +23,7 @@ Niels and Mathias attending on discord.
 
 _________________________________________________________________________________________________________
 
-# Friday 25/9 -2020
+# Friday 25/9 - 2020
 
 ### Attended members:
 All
@@ -48,7 +48,7 @@ Niels and Rastan attending on discord.
 _________________________________________________________________________________________________________
 
 
-# Friday 18/9 -2020
+# Friday 18/9 - 2020
 
 ### Attended members:
 ALL
@@ -76,7 +76,7 @@ Niels and Jakup attending through discord, rest physical.
 
 _________________________________________________________________________________________________________
 
-# Friday 11/9 2020
+# Friday 11/9 - 2020
 
 ### Attended members: 
 All
