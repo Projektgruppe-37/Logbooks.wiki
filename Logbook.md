@@ -1,3 +1,22 @@
+# Friday 2/10 - 2020
+
+### Attended members:
+All  
+Yakup and Mikail attending on discord.
+
+### Agenda 
+ - Finishing project proposal
+
+### Questions for Parisa (parni@mmmi.sdu.dk)
+
+### Next meeting
+ - Friday 02/10 - 10.00  
+
+### Homework for next time:  
+
+_________________________________________________________________________________________________________
+
+
 # Friday 1/10 - 2020
 # _EXTRA MEETING_
 
