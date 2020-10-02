@@ -2,7 +2,7 @@
 
 ### Attended members:
 All  
-Yakup and Mikail attending on discord.
+Jakup and Mikail attending on discord.
 
 ### Agenda 
  - Finishing the project proposal draft
