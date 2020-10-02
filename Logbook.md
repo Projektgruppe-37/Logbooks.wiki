@@ -7,6 +7,9 @@ Jakup and Mikail attending on discord.
 ### Agenda 
  - Finishing the project proposal draft
  - Spelling correction and type checking 
+ - Supervisor meeting
+ - Creating invitation for project proposal draft review
+ - Sending invitation and proposal draft to group 6 and 8
 
 ### Questions for Parisa (parni@mmmi.sdu.dk)
 
