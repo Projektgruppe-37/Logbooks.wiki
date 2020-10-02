@@ -14,7 +14,7 @@ Jakup and Mikail attending on discord.
 ### Questions for Parisa (parni@mmmi.sdu.dk)
 
 ### Next meeting
- - Friday 02/10 - 10.00  
+ - Friday 09/10 - 10.00  
 
 ### Homework for next time:  
 
