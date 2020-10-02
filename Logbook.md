@@ -5,7 +5,8 @@ All
 Yakup and Mikail attending on discord.
 
 ### Agenda 
- - Finishing project proposal
+ - Finishing the project proposal draft
+ - Spelling correction and type checking 
 
 ### Questions for Parisa (parni@mmmi.sdu.dk)
 
