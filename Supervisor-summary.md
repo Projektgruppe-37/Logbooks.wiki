@@ -2,16 +2,19 @@
 
 ### Attending members:
 ALL
-Niels and Rastan on Zoom
 
 ### Next meeting:
 Friday 09/10 12.00-13.00
 
 ### Agenda
-
+Talk about the project proposal
+ - Need to add frontpage with names
 
 ### Questions & Answers:
-1. 
+1. Should there be a system admin actor?
+ - Will find out to next time 
+2. Why the meeting was moved to 13 instead of 12
+ - Zoom bugged and delayed the meeting start in the invitation
 
 ________________________________________________________________________________________________________
 
