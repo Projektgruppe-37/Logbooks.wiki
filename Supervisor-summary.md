@@ -1,3 +1,20 @@
+# Friday 02/10 - 2020
+
+### Attending members:
+ALL
+Niels and Rastan on Zoom
+
+### Next meeting:
+Friday 09/10 12.00-13.00
+
+### Agenda
+
+
+### Questions & Answers:
+1. 
+
+________________________________________________________________________________________________________
+
 # Friday 25/9 - 2020
 
 ### Attending members:
@@ -5,7 +22,7 @@ ALL
 Niels and Rastan on Zoom
 
 ### Next meeting:
-Friday 02/9 12.00-13.00
+Friday 02/10 12.00-13.00
 
 ### Agenda
 
@@ -36,6 +53,7 @@ Friday 02/9 12.00-13.00
  - Do not focus on that now, finish the project proposal first. 
  - Can be included in the project proposal (could be in "Organization") 
 
+________________________________________________________________________________________________________
 
 # Friday 18/9 - 2020
 
