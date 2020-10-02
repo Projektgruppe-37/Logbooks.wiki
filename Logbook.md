@@ -1,4 +1,4 @@
-# Friday 2/10 - 2020
+# Friday 9/10 - 2020
 
 ### Attended members:
 All  
