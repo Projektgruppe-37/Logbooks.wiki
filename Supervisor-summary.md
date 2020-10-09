@@ -1,3 +1,28 @@
+# Friday 09/10 - 2020
+
+### Attending members:
+ALL
+
+### Next meeting:
+Friday 23/10 - kl. 12.00 - 13.00
+
+### Agenda
+- Get proposal review
+
+### Questions & Answers:
+1. Group 8, what to do? (did not show up to review)
+ - If not responded within the day, give them another chance to sent review (written)
+2. Parisa's review of the proposal:
+ - Better to justify the page
+ - Better to have number headings
+ - Add table captions
+ - Background: Increase quantity without losing quality.
+ - Quality is important
+ - The big aim is to improve the beer machine 
+   - What is the big aim? the objectives for achieving that.
+
+________________________________________________________________________________________________________
+
 # Friday 02/10 - 2020
 
 ### Attending members:
@@ -14,7 +39,7 @@ Talk about the project proposal
 1. Should there be a system admin actor?
  - Will find out to next time 
 2. Why the meeting was moved to 13 instead of 12
- - Zoom bugged and delayed the meeting start in the invitation
+ - Zoom bugged and delayed the meeting "start-time" in the invitation
 
 ________________________________________________________________________________________________________
 
