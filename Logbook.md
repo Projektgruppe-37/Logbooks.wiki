@@ -1,6 +1,28 @@
 # Friday 9/10 - 2020
 
 ### Attended members:
+All on discord
+
+### Agenda 
+ - Getting reviewed by group 8 (group 8 did not show up at Zoom meeting)
+ - Reviewing group 6
+ - Reading review sent by group 6 
+   - Adding changes to the proposal
+ - Supervisor meeting
+ - Finishing project proposal
+
+### Questions for Parisa (parni@mmmi.sdu.dk)
+
+### Next meeting
+
+### Homework for next time:  
+
+_________________________________________________________________________________________________________
+
+
+# Friday 9/10 - 2020
+
+### Attended members:
 All  
 Jakup and Mikail attending on discord.
 
